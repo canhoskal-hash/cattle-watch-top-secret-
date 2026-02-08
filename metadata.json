@@ -1,0 +1,8 @@
+
+{
+  "name": "Sudan Cattle Watch: Command Center v2.5",
+  "description": "Enterprise-grade predictive dashboard for NGOs and government agencies to track transhumance and mitigate conflict in South Sudan.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
